@@ -1,5 +1,5 @@
-Source SHA256: 8f8a2e9de2d276ac4deb070938dda3dae54ab162cbd75c97a34bb10c4d25c610
-Entries: 397476
+Source SHA256: f5da516cf77400724a35edae6e50e0b35db409c072e6657cd19c6f4fffd62be0
+Entries: 398196
 Suppressed blocks overlapping exceptions: 89
 Disabled by badfilter: 1
 Skipped rules: 744
