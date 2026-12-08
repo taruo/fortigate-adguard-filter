@@ -1,8 +1,8 @@
-Source SHA256: 94c03314fcf34933db066af898cdc7e45fc80d0c000dd1887d4b3d055875f094
-Entries: 398884
+Source SHA256: 8b288e0d9820c6368173b1340b73a3265f1bc58001396096b563539f4791ce81
+Entries: 401914
 Suppressed blocks overlapping exceptions: 89
 Disabled by badfilter: 1
-Skipped rules: 744
+Skipped rules: 745
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -507,6 +507,7 @@ Unsupported block pattern: ||telemetry.*.oraclecloud.com^
 Unsupported block pattern: ||events.*.oci.oraclecloud.com^
 Unsupported block pattern: ||logging.*.oci.oraclecloud.com^
 Unsupported block pattern: ||telemetry.*.oci.oraclecloud.com^
+Unsupported block pattern: ||analytics.chophim.
 Unsupported block pattern: ||analytics.dulo.
 Unsupported block pattern: ||cnt.iceporn.
 Unsupported block pattern: ||sw.vidmoly.
