@@ -1,6 +1,6 @@
-Source SHA256: 8b288e0d9820c6368173b1340b73a3265f1bc58001396096b563539f4791ce81
-Entries: 401914
-Suppressed blocks overlapping exceptions: 89
+Source SHA256: b490b3affb4f9ef6b71ebe58873a3377ce87a11dab206b36601388f921c299c7
+Entries: 402616
+Suppressed blocks overlapping exceptions: 90
 Disabled by badfilter: 1
 Skipped rules: 745
 
@@ -16,6 +16,7 @@ Exception handling (conservative):
 @@||buyad.bi-xenon.cn^ => allow buyad.bi-xenon.cn and subdomains
 @@||captcha.su.baidu.com^ => allow captcha.su.baidu.com and subdomains
 @@||img.ads.tvb.com^ => allow img.ads.tvb.com and subdomains
+@@||tourism.visitorlando.com^| => allow tourism.visitorlando.com and subdomains
 @@||analytics.cibc.com^| => allow analytics.cibc.com and subdomains
 @@||unsubscribe.email.premierleague.com^| => allow unsubscribe.email.premierleague.com and subdomains
 @@||data.email.premierleague.com^| => allow data.email.premierleague.com and subdomains
