@@ -1,8 +1,8 @@
-Source SHA256: 1df0e82c2077cbc33cd2390342b4e0bfe15a07ab18a0a10a70cf40720662e0c1
-Entries: 404338
+Source SHA256: f92259a3bf124c26226fe75604e3267d7f285f3f2dbec16988b49d64bb64aa9d
+Entries: 405006
 Suppressed blocks overlapping exceptions: 90
 Disabled by badfilter: 1
-Skipped rules: 745
+Skipped rules: 746
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -504,6 +504,7 @@ Unsupported block pattern: ||200.72.40.46^
 Unsupported block pattern: ||countly.
 Unsupported block pattern: ||countly-
 Unsupported block pattern: |piwik.
+Unsupported block pattern: ||vitals-prod-*.run.app^
 Unsupported block pattern: ||telemetry.*.oraclecloud.com^
 Unsupported block pattern: ||events.*.oci.oraclecloud.com^
 Unsupported block pattern: ||logging.*.oci.oraclecloud.com^
