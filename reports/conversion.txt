@@ -1,8 +1,8 @@
-Source SHA256: 11fcdf21ff3f38ba7127752ceb1f603d219d8d7ea86f9b1a5b87b0c0c11d313f
-Entries: 412042
+Source SHA256: 1266f22d77ecfdda847bcdaa2d765ad6e53a5112fc01d5b9d6887ba4855e2f74
+Entries: 412800
 Suppressed blocks overlapping exceptions: 90
 Disabled by badfilter: 1
-Skipped rules: 746
+Skipped rules: 747
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -673,6 +673,7 @@ Unsupported block pattern: ||*cdn-settings.appsflyersdk.com^
 Unsupported block pattern: ||*launches.appsflyersdk.com^
 Unsupported block pattern: ||*conversions.appsflyersdk.com^
 Unsupported block pattern: ||*register.appsflyersdk.com^
+Unsupported block pattern: -inapps.appsflyersdk.com^
 Unsupported block pattern: dlsdk.appsflyer.com^
 Unsupported block pattern: ||log*.boomplaymusic.com^
 Unsupported block pattern: ||log-*.isnssdk.com^
