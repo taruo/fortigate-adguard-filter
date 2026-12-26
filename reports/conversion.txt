@@ -1,8 +1,8 @@
-Source SHA256: 024465cbd6e9b6a26111158e6b23efa29946152e620e16025acb4a9b5169fb6b
-Entries: 416424
-Suppressed blocks overlapping exceptions: 90
+Source SHA256: a060f18e1e1ab24779f567a277b7db1203286783f23c6b7790bcff846e74f096
+Entries: 415610
+Suppressed blocks overlapping exceptions: 89
 Disabled by badfilter: 1
-Skipped rules: 747
+Skipped rules: 748
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -443,6 +443,7 @@ Unsupported block pattern: ||adv0*.msa.cdn.mediaset.net^
 Unsupported block modifier: /^https:\/\/(a|c)\.[0-9a-f]{56}\.com$/
 Unsupported block modifier: /^(a|c)\.[0-9a-f]{56}\.com$/
 Unsupported block pattern: ||54.222.186.106^
+Unsupported block pattern: ||stamye.tech
 Unsupported block pattern: .libaishuo.com^
 Unsupported block pattern: ||adapi*.boomplaymusic.com^
 Unsupported block pattern: ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^
