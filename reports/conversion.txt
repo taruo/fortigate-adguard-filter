@@ -1,8 +1,8 @@
-Source SHA256: a060f18e1e1ab24779f567a277b7db1203286783f23c6b7790bcff846e74f096
-Entries: 415610
+Source SHA256: acb4a02e13474839a589aeaaa53eb4dcfc477e6bc751d346521d1b123221b53e
+Entries: 416394
 Suppressed blocks overlapping exceptions: 89
 Disabled by badfilter: 1
-Skipped rules: 748
+Skipped rules: 749
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -922,6 +922,7 @@ Unsupported block pattern: ||uc*.atobo.com^
 Unsupported block pattern: ||union*.365inews.com^
 Unsupported block pattern: ||ysdm*.ys137.com.cn^
 Unsupported block pattern: ||util-*.simply-hentai.com^
+Unsupported block pattern: ||bathchannel.com
 Unsupported block pattern: ||tracking*.euroads.fi^
 Unsupported block pattern: ||aff*.kolektiva.net^
 Unsupported block pattern: -logging.nextmedia.com^
