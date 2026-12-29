@@ -1,8 +1,8 @@
-Source SHA256: ddd1544b8280f94504372970b73312728f6039ccfcd525ffb2124ce2bc497d40
-Entries: 417144
+Source SHA256: 0b3cb1740d67ed9d8f2db12f06d46f5e0449a3dca1bebf225e1181f178b00f98
+Entries: 422148
 Suppressed blocks overlapping exceptions: 89
 Disabled by badfilter: 1
-Skipped rules: 749
+Skipped rules: 748
 
 Exception handling (conservative):
 @@||ad.10010.com^ => allow ad.10010.com and subdomains
@@ -728,7 +728,6 @@ Unsupported block pattern: -rtb.gravite.net^
 Unsupported block pattern: ||mon*-misc-lf.fqnovel.com^
 Unsupported block pattern: -applog*.fqnovel.com^
 Unsupported block pattern: ||sonar*.xy.fbcdn.net^
-Unsupported block pattern: ||admob-app-id-*.firebaseio.com^
 Unsupported block pattern: ||analytics-*-nfl.yinzcam.com^
 Unsupported block pattern: ||logservice-*.platform.dbankcloud.cn^
 Unsupported block pattern: ||ubacollect-*.cloud.dbankcloud.cn^
